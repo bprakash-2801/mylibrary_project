@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: mylibrary-bharath-example
+Version: 0.1.0
+Summary: A simple Python library with classes and objects
+Author: Bharath
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# mylibrary-aswin-example
+
+A simple example Python library with classes and objects.
+
+## Install
+
+```bash
+pip install git+https://github.com/yourusername/mylibrary_project.git

@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/mylibrary/__init__.py
+src/mylibrary/person.py
+src/mylibrary/student.py
+src/mylibrary_bharath_example.egg-info/PKG-INFO
+src/mylibrary_bharath_example.egg-info/SOURCES.txt
+src/mylibrary_bharath_example.egg-info/dependency_links.txt
+src/mylibrary_bharath_example.egg-info/top_level.txt
